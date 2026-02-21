@@ -1,0 +1,26 @@
+起点：洞外 (dongwai) (exit: northwest: hukou)
+路径：northwest;north;northeast
+
+# 中断点：后洞 (houdong)
+# 新起点：密洞 (midong1) (exit: down: houdong)
+路径：
+
+# 中断点：密洞 (midong1)
+# 新起点：密洞 (midong2) (exit: down: houdong)
+路径：
+
+# 中断点：密洞 (midong2)
+# 新起点：密洞 (midong3) (exit: down: houdong)
+路径：
+
+# 中断点：密洞 (midong3)
+# 新起点：密洞 (midong4) (exit: down: houdong)
+路径：
+
+# 中断点：密洞 (midong4)
+# 新起点：密洞 (midong5) (exit: down: houdong)
+路径：
+
+# 中断点：密洞 (midong5)
+# 新起点：山路 (shanlu1) (exit: southdown: shanlu3)
+路径：southdown;southdown;westup;westup;northwest;southeast;eastdown;eastdown;southeast;southeast;southeast;southdown

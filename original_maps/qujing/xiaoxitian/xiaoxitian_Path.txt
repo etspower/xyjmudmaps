@@ -1,0 +1,2 @@
+起点：寺门 (simen) (exit: northwest: lindao11, south: siyuan)
+路径：northwest;northwest;north;west;southwest;west;east;northeast;east;south;east;northeast;east;east;east;west;west;west;southwest;west;southeast;southeast;south;southwest;south;north;northeast;east;north;south;south;north;east

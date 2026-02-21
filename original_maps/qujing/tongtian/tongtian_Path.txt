@@ -1,0 +1,6 @@
+起点：冰道 (bing1) (exit: west: hexi3, east: bing2, south: bing3)
+路径：west;north;north;south;northwest;southeast;south;south;east;east;east;north;north;south;west;east;south;south;east;northeast;east;north;north;out;west;out;east;northeast;out;northwest;out;southeast;northwest;west;south;east;out;southeast;out;west;southwest;west;south;south;north;north;north;west;west;west;south;south
+
+# 中断点：河西 (hexi6)
+# 新起点：河底 (hedi) (exit: up: bing2)
+路径：

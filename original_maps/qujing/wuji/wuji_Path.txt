@@ -1,0 +1,86 @@
+起点：东门 (eastgate) (exit: west: estreet)
+路径：west;south
+
+# 中断点：四季水果店 (fruit)
+# 新起点：后院 (backyard) (exit: )
+路径：
+
+# 中断点：后院 (backyard)
+# 新起点：寝宫 (bedroom) (exit: )
+路径：
+
+# 中断点：寝宫 (bedroom)
+# 新起点：东厢房 (eastroom) (exit: west: zheng)
+路径：west;south;north;west
+
+# 中断点：西厢房 (westroom)
+# 新起点：坤元街 (estreet2) (exit: south: kezhan, east: estreet)
+路径：south
+
+# 中断点：坤元客栈 (kezhan)
+# 新起点：后院 (garden) (exit: south: bedroom, east: stable, north: shufang)
+路径：east
+
+# 中断点：马槽 (stable)
+# 新起点：山顶 (hilltop) (exit: )
+路径：
+
+# 中断点：山顶 (hilltop)
+# 新起点：太子府 (house) (exit: northeast: shufang, east: garden)
+路径：northeast
+
+# 中断点：书房 (shufang)
+# 新起点：白玉回廊 (huilang) (exit: south: palace, north: huilang2)
+路径：south;south;west
+
+# 中断点：宫墙外围 (wall3)
+# 新起点：白玉回廊 (huilang2) (exit: south: huilang, west: ziyun)
+路径：west
+
+# 中断点：紫云宫 (ziyun)
+# 新起点：后宰门 (hzm) (exit: south: wall)
+路径：south;east
+
+# 中断点：宫墙外围 (wall2)
+# 新起点：锦香亭 (jxt) (exit: north: qiyutan, east: huilang)
+路径：north
+
+# 中断点：祈雨坛 (qiyutan)
+# 新起点：乾元街 (nstreet) (exit: north: nstreet2)
+路径：north
+
+# 中断点：乾元街 (nstreet2)
+# 新起点：山路 (road1) (exit: )
+路径：
+
+# 中断点：山路 (road1)
+# 新起点：山路 (road2) (exit: westup: road3)
+路径：westup
+
+# 中断点：山路 (road3)
+# 新起点：山路 (road4) (exit: northwest: temple, west: road5)
+路径：northwest;south;westdown
+
+# 中断点：山路 (road6)
+# 新起点：山路 (road7) (exit: westdown: street1)
+路径：westdown;west
+
+# 中断点：官道 (street2)
+# 新起点：蕊祥宫 (rxg) (exit: )
+路径：
+
+# 中断点：蕊祥宫 (rxg)
+# 新起点：山道 (shandao1) (exit: southwest: shandao2)
+路径：southwest;southwest;southwest
+
+# 中断点：山道 (shandao3)
+# 新起点：山道 (shandao4) (exit: southwest: shandao5)
+路径：southwest
+
+# 中断点：山道 (shandao5)
+# 新起点：水晶宫 (shuijing) (exit: up: well, east: shuijing, west: shuijing, south: shuijing, north: shuijing)
+路径：up;up
+
+# 中断点：御花园 (yuhua)
+# 新起点：乾坤广场 (square) (exit: north: nstreet)
+路径：

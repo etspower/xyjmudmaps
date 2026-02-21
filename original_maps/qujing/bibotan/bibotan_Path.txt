@@ -1,0 +1,50 @@
+起点：月门 (yuemen) (exit: north: hua_qian, east: yuetai1)
+路径：north;northeast;southwest;northwest;northwest;northeast;northeast;southeast;southeast
+
+# 中断点：后花园 (hua_li)
+# 新起点：芙蓉亭 (furong) (exit: east: hua_li, north: hua_kun, west: hua_kan)
+路径：
+
+# 中断点：芙蓉亭 (furong)
+# 新起点：古渡口 (gudu) (exit: west: xiaolu3)
+路径：west;northwest;westup;northwest;northup;eastup;northdown;northeast;north;northwest;north
+
+# 中断点：羊肠小路 (yangchang3)
+# 新起点：寒玉堂 (hanyu) (exit: )
+路径：
+
+# 中断点：寒玉堂 (hanyu)
+# 新起点：冷香殿 (lengxiang) (exit: )
+路径：
+
+# 中断点：冷香殿 (lengxiang)
+# 新起点：龙沙台 (longtai1) (exit: north: yujie)
+路径：north
+
+# 中断点：玉阶 (yujie)
+# 新起点：龙沙台 (longtai2) (exit: north: yuemen, east: sleeproom)
+路径：east
+
+# 中断点：睡房 (sleeproom)
+# 新起点：芦花荡 (luhua1) (exit: east: luhua4, north: luhua2, south: luhua3)
+路径：east;east;north;east;east;north;east;east
+
+# 中断点：芦花荡 (luhua3)
+# 新起点：乱石坡 (shipo4) (exit: )
+路径：
+
+# 中断点：乱石坡 (shipo4)
+# 新起点：霜雨轩 (shuangyu) (exit: )
+路径：
+
+# 中断点：霜雨轩 (shuangyu)
+# 新起点：碧波潭水晶宫 (shuijg) (exit: north: longtai2, east: hanyu, west: lengxiang)
+路径：north;north;east
+
+# 中断点：月台小径 (yuetai1)
+# 新起点：潭底小径 (tandi1) (exit: south: tandi2)
+路径：south;south
+
+# 中断点：潭底小径 (tandi3)
+# 新起点：潭边小路 (xiaolu1) (exit: northeast: xiaolu2)
+路径：northeast

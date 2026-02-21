@@ -1,0 +1,2 @@
+起点：大路 (dalu1) (exit: southwest: dalu2, east: huangye2)
+路径：southwest;southwest;south;south;south;south;south;south;southwest;northeast;north;north;north;north;north;west;north;north;south;south;south;west;north;west;north;south;south;north;west;north;north;south;south;west;north;south;south;west;north;north;south;west;north;south;south;west;east;east;south;north;north;east;east;south;south;southwest;southeast;northeast;northwest;north;north;east;south;east;east;south

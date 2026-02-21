@@ -1,0 +1,18 @@
+起点：石洞门 (shimen) (exit: west: dongkou)
+路径：west;west;northdown;eastdown;northdown;eastdown;north;northeast;northwest;northup;northup;eastdown;northdown;northdown;northeast;northeast;westup;eastdown;east;east;east;south
+
+# 中断点：红色庄院 (hongse)
+# 新起点：洞内 (dongnei) (exit: out: shimen)
+路径：out;west;west;northdown;eastdown;northdown;eastdown;north;northup;northup;northup;eastdown;northdown;northdown;northeast;northeast;east;east;east;north;south;east;southeast
+
+# 中断点：取经路 (qujinglu)
+# 新起点：红岩潭 (hongyan) (exit: west: shan4)
+路径：
+
+# 中断点：红岩潭 (hongyan)
+# 新起点：火焰山 (huoyan) (exit: westdown: huoyan, eastdown: huoyan, northup: huoyan, southup: huoyan)
+路径：
+
+# 中断点：火焰山 (huoyan)
+# 新起点：火焰山 (nofire) (exit: northwest: shanwai, eastdown: shanbian)
+路径：northwest

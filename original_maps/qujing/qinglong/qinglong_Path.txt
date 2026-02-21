@@ -1,0 +1,6 @@
+起点：洞口 (dongkou) (exit: southwest: shanding, north: tongdao1)
+路径：southwest;southwest;southdown;southeast;eastdown;eastdown;southeast;southwest;southeast;southdown;southeast;northwest;northup;northwest;northeast;northwest;westup;westup;northwest;northup;northeast;northeast;north;northwest;southeast;east;northeast;southwest;east;west;southeast
+
+# 中断点：卧王室 (wowang3)
+# 新起点：山涧 (jian1) (exit: up: shanjian)
+路径：

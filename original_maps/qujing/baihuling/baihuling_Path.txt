@@ -1,0 +1,18 @@
+起点：枯骨洞 (cave) (exit: )
+路径：
+
+# 中断点：枯骨洞 (cave)
+# 新起点：白虎岭 (entrance) (exit: )
+路径：
+
+# 中断点：白虎岭 (entrance)
+# 新起点：囚洞 (jail) (exit: )
+路径：
+
+# 中断点：囚洞 (jail)
+# 新起点：maze (maze_generator) (exit: )
+路径：
+
+# 中断点：maze (maze_generator)
+# 新起点：枯骨洞 (small_cave) (exit: )
+路径：

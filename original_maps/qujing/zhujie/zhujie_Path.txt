@@ -1,0 +1,2 @@
+起点：石门 (shimen) (exit: east: can, northwest: da, southwest: shanlu10)
+路径：east;northeast;southwest;west;northwest;west;southwest;west;northwest;west;southwest;northeast;east;southeast;east;northeast;east;southeast;southwest;west;northwest;northeast;northeast;east;east;east;southeast;southwest;southdown;southwest;northwest;west;west;southdown;southwest;southeast;southdown;southwest

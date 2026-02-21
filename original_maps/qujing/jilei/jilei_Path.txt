@@ -1,0 +1,2 @@
+起点：仓库 (cangku) (exit: northeast: canting)
+路径：northeast;east;northeast;northwest;north;northeast;northeast;northdown;west;northwest;northeast;northdown;northeast;west;northwest;southeast;east;southeast;northeast;southwest;northwest;southwest;southup;southwest;southeast;east;southup;southwest;southeast;southwest;southeast;southwest;southeast

@@ -1,0 +1,74 @@
+起点：观门 (gate) (exit: northup: shaoxiang)
+路径：northup;northup;north;northup;enter;east;north;westup;up
+
+# 中断点：乘云阁 (chengyun)
+# 新起点：亭底暗室 (anshi) (exit: up: mudanting)
+路径：up;north;north;northeast;northeast;northwest;southwest;northwest;northeast;northeast
+
+# 中断点：八卦桥 (wzgmaze5)
+# 新起点：亭底秘室 (anshi-more1) (exit: out: anshi)
+路径：
+
+# 中断点：亭底秘室 (anshi-more1)
+# 新起点：白菜地 (baicaidi) (exit: northwest: xiguadi)
+路径：northwest;southwest;south;southeast;northeast
+
+# 中断点：茄子地 (qiezidi)
+# 新起点：东小廊 (eastway1) (exit: north: eastway2, west: guangchang)
+路径：north;north;north;north;north;west;west
+
+# 中断点：西小廊 (westway6)
+# 新起点：鼓阁 (guge) (exit: )
+路径：
+
+# 中断点：鼓阁 (guge)
+# 新起点：后院 (houyuan) (exit: south: houdian)
+路径：
+
+# 中断点：后院 (houyuan)
+# 新起点：荷塘中 (inpool) (exit: )
+路径：
+
+# 中断点：荷塘中 (inpool)
+# 新起点：讲经堂 (jiangjing) (exit: eastup: yanzhen)
+路径：
+
+# 中断点：讲经堂 (jiangjing)
+# 新起点：菊园 (juyuan) (exit: northwest: shuoyaopu, south: houyuan)
+路径：northwest
+
+# 中断点：芍药圃 (shuoyaopu)
+# 新起点：林荫小道 (linyin1) (exit: north: linyin2)
+路径：north;northup;northup;northup;north;northup;west;north;north;north;north;east
+
+# 中断点：睡房 (sleep)
+# 新起点：荷塘边 (northpool) (exit: north: huangguadi)
+路径：
+
+# 中断点：荷塘边 (northpool)
+# 新起点：人参果园 (renshenguo-yuan) (exit: )
+路径：
+
+# 中断点：人参果园 (renshenguo-yuan)
+# 新起点：山路 (shanlu1) (exit: south: yunti)
+路径：
+
+# 中断点：山路 (shanlu1)
+# 新起点：山路 (shanlu2) (exit: southdown: shanlu1)
+路径：
+
+# 中断点：山路 (shanlu2)
+# 新起点：望仙台 (wangxian) (exit: )
+路径：
+
+# 中断点：望仙台 (wangxian)
+# 新起点：西偏殿 (wpiandian) (exit: east: zhengdian, west: westway2)
+路径：
+
+# 中断点：西偏殿 (wpiandian)
+# 新起点：寻真台 (xunzhen) (exit: )
+路径：
+
+# 中断点：寻真台 (xunzhen)
+# 新起点：斋房 (zaifang) (exit: )
+路径：

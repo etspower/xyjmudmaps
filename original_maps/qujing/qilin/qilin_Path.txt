@@ -1,0 +1,14 @@
+起点：剥皮亭 (bopi) (exit: west: dongnei, northwest: piangong)
+路径：west;southwest;eastdown;southeast;northwest;westup;northeast;northwest;northwest;southeast;east;northeast
+
+# 中断点：后宫 (hougong)
+# 新起点：承雷石 (chenglei) (exit: left: shan12, right: shan13)
+路径：left;left;left;left;left
+
+# 中断点：山环路 (shan13)
+# 新起点：坡路 (polu1) (exit: eastup: polu2, southwest: tian4)
+路径：eastup;eastup;southeast
+
+# 中断点：坡路 (polu4)
+# 新起点：山环路 (shan21) (exit: left: shan24, right: shan22)
+路径：left;left;left

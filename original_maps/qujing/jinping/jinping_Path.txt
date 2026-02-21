@@ -1,0 +1,2 @@
+起点：府门 (fumen) (exit: east: xiaojie4, south: datang)
+路径：east;north;north;north;north;northwest;northwest;southeast;southeast;south;south;south;east;west;south;east;east;north;south;east;north;north;north;south;east;west;south;east;west;south;southeast;southeast;southeast;south;south;southeast;southeast;northwest;northwest;north;eastup;east;east;north;east;south;east;southeast;northwest;west;west;west;west;westdown;north;northwest;northwest;northwest;west;west;south;north;west;west;south

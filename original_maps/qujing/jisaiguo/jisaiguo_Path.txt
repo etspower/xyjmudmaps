@@ -1,0 +1,70 @@
+起点：中市 (centermarket) (exit: east: eastmarket, south: restaurant, northup: yunqi)
+路径：east;east;east;east;northeast;east;eastup;southeast
+
+# 中断点：山路 (to-baoxiang5)
+# 新起点：南湾竹屋 (bamboo) (exit: )
+路径：
+
+# 中断点：南湾竹屋 (bamboo)
+# 新起点：大雄宝殿 (baodian) (exit: southdown: inner3)
+路径：southdown;south;south;south;west;east;east;east
+
+# 中断点：金光寺东街 (east4)
+# 新起点：茶室 (cha) (exit: )
+路径：
+
+# 中断点：茶室 (cha)
+# 新起点：路口 (crosswest) (exit: east: westmarket, south: west1)
+路径：east;south
+
+# 中断点：银器铺 (silver)
+# 新起点：金光寺东街 (east1) (exit: south: east2)
+路径：south;south
+
+# 中断点：金光寺东街 (east3)
+# 新起点：经堂 (jing) (exit: )
+路径：
+
+# 中断点：经堂 (jing)
+# 新起点：平西大路 (pingxi) (exit: west: pingxi1, southwest: yangchang3)
+路径：west
+
+# 中断点：平西大路 (pingxi1)
+# 新起点：羊肉店 (restaurant) (exit: )
+路径：
+
+# 中断点：羊肉店 (restaurant)
+# 新起点：琉璃塔一层 (tower1) (exit: )
+路径：
+
+# 中断点：琉璃塔一层 (tower1)
+# 新起点：琉璃塔十层 (tower10) (exit: up: tower11)
+路径：up;up;up
+
+# 中断点：琉璃塔十三层 (tower13)
+# 新起点：琉璃塔二层 (tower2) (exit: down: tower1)
+路径：
+
+# 中断点：琉璃塔二层 (tower2)
+# 新起点：琉璃塔三层 (tower3) (exit: up: tower4)
+路径：up;up;up;up;up;up
+
+# 中断点：琉璃塔九层 (tower9)
+# 新起点：金光寺西街 (west1) (exit: south: west2)
+路径：south;south;south
+
+# 中断点：金光寺西街 (west4)
+# 新起点：祭赛国西门 (westgate) (exit: east: crosswest)
+路径：east;east;north
+
+# 中断点：药铺 (yaopu)
+# 新起点：五凤楼 (wufeng) (exit: )
+路径：
+
+# 中断点：五凤楼 (wufeng)
+# 新起点：香堂 (xiang) (exit: )
+路径：
+
+# 中断点：香堂 (xiang)
+# 新起点：云霁台 (yunqi) (exit: north: wufeng)
+路径：

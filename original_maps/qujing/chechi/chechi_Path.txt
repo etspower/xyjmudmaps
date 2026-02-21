@@ -1,0 +1,46 @@
+起点：殿门 (dianmen) (exit: southdown: banlu1, west: zhai, east: wugu, north: sanqing)
+路径：southdown;southdown;southdown;west;west;west;north;north;north;north;north;north;east;east;east;east;east;east;south;south;north;north;west;west;west;southup;eastup;southwest;southup;southeast;east;east;east;northup;southdown;west;west;north;north;south;south;southeast;northwest;west;northwest;northdown;northeast;westdown;northdown;west;west;west;south;south;south;east;north;north;west;east;south;east;east;east;north;north;west;east;south;west;east;south;west;west;west;west;east;south;south;west;east;east;east;north;west;west;north;north;north;north;east;east;east;east;south;south;south;south;west;west;north;north;north;north;north;west;east;east;west;south;west;south;east;east;north;south;west;south;south;south;east;east;north;east;south;south;south;west;west;west;northup;northup;northup;west;east;east;west;north;north;northwest;southeast;south;northeast;east;east;west;west;southwest;south;southdown;southdown;southdown;west;west;west;north;north;north;west;southwest;northeast;east;east;south;south;west;east;south;north;north;east;east;east;east;south;east;west;south;east
+
+# 中断点：凤阁 (feng)
+# 新起点：秘院 (miyuan1) (exit: south: cangjing)
+路径：
+
+# 中断点：秘院 (miyuan1)
+# 新起点：秘院 (miyuan2) (exit: south: cangjing)
+路径：
+
+# 中断点：秘院 (miyuan2)
+# 新起点：秘院 (miyuan3) (exit: south: cangjing)
+路径：
+
+# 中断点：秘院 (miyuan3)
+# 新起点：秘院 (miyuan4) (exit: south: cangjing)
+路径：
+
+# 中断点：秘院 (miyuan4)
+# 新起点：秘院 (miyuan5) (exit: south: cangjing)
+路径：
+
+# 中断点：秘院 (miyuan5)
+# 新起点：秘院 (miyuan6) (exit: south: cangjing)
+路径：
+
+# 中断点：秘院 (miyuan6)
+# 新起点：秘院 (miyuan7) (exit: south: cangjing)
+路径：
+
+# 中断点：秘院 (miyuan7)
+# 新起点：秘院 (miyuan8) (exit: south: cangjing)
+路径：
+
+# 中断点：秘院 (miyuan8)
+# 新起点：秘院 (miyuan9) (exit: south: cangjing)
+路径：
+
+# 中断点：秘院 (miyuan9)
+# 新起点：沙滩 (shatan1) (exit: west: dongmen)
+路径：
+
+# 中断点：沙滩 (shatan1)
+# 新起点：沙滩 (shatan2) (exit: south: shatan3)
+路径：south

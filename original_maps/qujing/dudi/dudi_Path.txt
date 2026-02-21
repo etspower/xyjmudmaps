@@ -1,0 +1,10 @@
+起点：洞口 (dongkou) (exit: southwest: dudi2, enter: yidong)
+路径：southwest;northeast;southwest;southwest;southeast;southdown;southeast;westdown;southeast;eastdown;southwest;west;east;southeast;northeast;east;west;southwest;northwest;northeast;westup;northwest;eastup;northwest;northup;northwest;northeast;southeast;enter
+
+# 中断点：一洞门 (yidong)
+# 新起点：洞厅 (dongting) (exit: northwest: sandong, south: huating)
+路径：northwest;north
+
+# 中断点：二洞门 (erdong)
+# 新起点：花亭子 (huating) (exit: north: dongting, east: neigong)
+路径：east

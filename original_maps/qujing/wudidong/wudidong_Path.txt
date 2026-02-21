@@ -1,0 +1,126 @@
+起点：彩楼 (bedroom-gate) (exit: east: inner-bedroom)
+路径：east
+
+# 中断点：寝室 (inner-bedroom)
+# 新起点：寝室 (bedroom) (exit: west: temple-qiandian)
+路径：west;north;north;south;west;north
+
+# 中断点：铁匠铺 (smithy)
+# 新起点：避妖室 (biyaoshi) (exit: )
+路径：
+
+# 中断点：避妖室 (biyaoshi)
+# 新起点：洞穴 (book-cave1) (exit: up: weaponry)
+路径：up
+
+# 中断点：兵器库 (weaponry)
+# 新起点：洞穴 (book-cave2) (exit: )
+路径：
+
+# 中断点：洞穴 (book-cave2)
+# 新起点：秘洞 (cave1) (exit: )
+路径：
+
+# 中断点：秘洞 (cave1)
+# 新起点：绝崖 (cave2) (exit: )
+路径：
+
+# 中断点：绝崖 (cave2)
+# 新起点：大雄宝殿 (daxiong-baodian) (exit: )
+路径：
+
+# 中断点：大雄宝殿 (daxiong-baodian)
+# 新起点：山顶 (dong) (exit: )
+路径：
+
+# 中断点：山顶 (dong)
+# 新起点：洞门 (dong1) (exit: up: dong)
+路径：
+
+# 中断点：洞门 (dong1)
+# 新起点：前洞 (dong2) (exit: south: dong1, west: kitchen, north: square2)
+路径：west
+
+# 中断点：厨房 (kitchen)
+# 新起点：龙穴 (dragon-room) (exit: )
+路径：
+
+# 中断点：龙穴 (dragon-room)
+# 新起点：小村口 (entrance) (exit: west: road1)
+路径：west;west;south;south;north;north;west;south;north;north
+
+# 中断点：学堂 (xuetang)
+# 新起点：小村口 (exit) (exit: west: dalu3)
+路径：
+
+# 中断点：小村口 (exit)
+# 新起点：取经路 (firemount-wudidong1) (exit: southeast: lin3)
+路径：
+
+# 中断点：取经路 (firemount-wudidong1)
+# 新起点：小山头 (firemount-wudidong2) (exit: eastdown: firemount-wudidong1)
+路径：
+
+# 中断点：小山头 (firemount-wudidong2)
+# 新起点：取经路 (firemount-wudidong3) (exit: southwest: entrance)
+路径：
+
+# 中断点：取经路 (firemount-wudidong3)
+# 新起点：供室 (gongshi) (exit: east: cave2)
+路径：
+
+# 中断点：供室 (gongshi)
+# 新起点：偏洞 (guanjia) (exit: )
+路径：
+
+# 中断点：偏洞 (guanjia)
+# 新起点：后洞 (houdong) (exit: north: tang-gate, east: bedroom-gate)
+路径：north;north
+
+# 中断点：大殿 (inner-tang)
+# 新起点：后院 (houyuan) (exit: )
+路径：
+
+# 中断点：后院 (houyuan)
+# 新起点：狱门 (jail) (exit: south: trap)
+路径：south;south
+
+# 中断点：石洞 (lock)
+# 新起点：暗室 (mishi) (exit: )
+路径：
+
+# 中断点：暗室 (mishi)
+# 新起点：狱中 (monk) (exit: )
+路径：
+
+# 中断点：狱中 (monk)
+# 新起点：黑暗中 (punish) (exit: )
+路径：
+
+# 中断点：黑暗中 (punish)
+# 新起点：山腹 (shanlu1) (exit: southwest: shanlu2)
+路径：southwest;southup;southup
+
+# 中断点：黑松林 (shanlu4)
+# 新起点：甬道 (square2) (exit: west: guanjia, south: dong2, east: weaponry)
+路径：
+
+# 中断点：甬道 (square2)
+# 新起点：蒸笼 (steamer) (exit: )
+路径：
+
+# 中断点：蒸笼 (steamer)
+# 新起点：华严寺 (temple-gate) (exit: )
+路径：
+
+# 中断点：华严寺 (temple-gate)
+# 新起点：后殿 (temple-houdian) (exit: )
+路径：
+
+# 中断点：后殿 (temple-houdian)
+# 新起点：卧房 (wdd_bedroom) (exit: )
+路径：
+
+# 中断点：卧房 (wdd_bedroom)
+# 新起点：井底 (well) (exit: east: dragon-room)
+路径：

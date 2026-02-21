@@ -1,0 +1,22 @@
+起点：暗道 (andao1) (exit: )
+路径：
+
+# 中断点：暗道 (andao1)
+# 新起点：暗道 (andao2) (exit: )
+路径：
+
+# 中断点：暗道 (andao2)
+# 新起点：暗道 (andao3) (exit: )
+路径：
+
+# 中断点：暗道 (andao3)
+# 新起点：山坡 (shanpo1) (exit: northeast: shilu5, eastup: shanpo2, southup: shanpo4, southwest: shanpo3)
+路径：northeast;northwest;northwest;northeast;southwest;south;southeast;southeast;southwest;eastup;southeast;eastup;southeast;southeast;southwest;southup;west;west;west;northwest;northwest;northdown;northeast;northeast;southup
+
+# 中断点：山坡 (shanpo4)
+# 新起点：兔穴 (tuxue1) (exit: east: andao1, southeast: andao2)
+路径：
+
+# 中断点：兔穴 (tuxue1)
+# 新起点：兔穴 (tuxue2) (exit: west: andao1, southwest: andao3)
+路径：

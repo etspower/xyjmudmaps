@@ -1,0 +1,2 @@
+起点：东门 (dongmen) (exit: east: dalu1, west: zhongshi)
+路径：east;east;east;west;south;south;south;south;west;west;west;west;west;west;southwest;west;east;northeast;east;east;east;north;north;north;north;north;north;east;north;south;east;east;east;north;south;south;northwest;west;west;west;west;north;south;west;south;south;east;west;west;west;west;west;east;east;north;south;east;north;south;south;north;east;north;east;west;south;east;east;south;south;west;west;east;east;east

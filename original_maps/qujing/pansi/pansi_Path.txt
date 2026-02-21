@@ -1,0 +1,10 @@
+起点：门前 (menqian) (exit: northwest: qiaolin6, east: yuannei)
+路径：northwest;northwest;west;southwest;southwest;northeast;southeast;east;southdown;northup;west;northwest;northeast;west;northwest;west;south;south;south;southwest;northeast;north;west;east;north;north;east;southeast;east;east;northwest;northwest;northwest;westdown;northwest;southeast;eastup;northeast;eastdown;eastdown;down;down;down;down;down;up;up;up;up;up;westup;westup;southwest;southeast;southeast;eastdown;east;northeast;southwest;west;westup;southeast;southeast;southeast;east;south;west;east;east;northeast;southwest;south
+
+# 中断点：客房 (ke)
+# 新起点：碧溪 (bixi1) (exit: southwest: shiwu, east: bixi2)
+路径：southwest;west;southwest;north;northwest;southdown;southwest;southdown;west;east;northup;northeast;northup;southeast;south;northeast;east;southeast;east;east;north;northwest;west;southwest;enter
+
+# 中断点：屋内 (wunei)
+# 新起点：院外 (yuanwai1) (exit: south: yuannei)
+路径：

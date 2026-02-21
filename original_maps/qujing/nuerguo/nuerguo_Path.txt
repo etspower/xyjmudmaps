@@ -1,0 +1,30 @@
+起点：庵内 (annei) (exit: out: juxianan)
+路径：out;northdown;north;northwest;north;north;west;northup;north;north;north
+
+# 中断点：绿迷宫 (greenyard)
+# 新起点：长别亭 (changbie) (exit: northwest: end, eastdown: shanpo, southdown: xiaolu4)
+路径：northwest
+
+# 中断点：一线天 (end)
+# 新起点：东侧殿 (easthall) (exit: west: fronthall)
+路径：west;west;east;south;southdown;west;south;east;south;west;east;east;southeast;east;north
+
+# 中断点：茅屋 (maowu)
+# 新起点：子母河东岸 (eastriver1) (exit: east: start)
+路径：east
+
+# 中断点：山路 (start)
+# 新起点：子母河东岸 (eastriver2) (exit: north: eastriver1)
+路径：
+
+# 中断点：子母河东岸 (eastriver2)
+# 新起点：子母河东岸 (eastriver3) (exit: )
+路径：
+
+# 中断点：子母河东岸 (eastriver3)
+# 新起点：Unknown (map) (exit: )
+路径：
+
+# 中断点：Unknown (map)
+# 新起点：迷宫出口 (outlet) (exit: westup: shanpo)
+路径：westup;westup;southdown;southdown;southup;eastdown

@@ -1,0 +1,2 @@
+起点：洞内 (dongnei1) (exit: north: shidong, southwest: dongnei3)
+路径：north;northeast;northwest;north;southwest;west;southwest;southdown;westdown;eastup;northup;northeast;east;northeast;south;southeast;southeast;south;northeast;eastdown;northeast;east;west;southwest;westup;southwest;north;northwest;southwest;south;southwest;west;south

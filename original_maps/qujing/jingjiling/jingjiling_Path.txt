@@ -1,0 +1,34 @@
+起点：柏林 (bolin) (exit: northwest: shiya, southwest: zhulin)
+路径：northwest;southwest;east;southeast;northwest;southwest
+
+# 中断点：松林 (songlin)
+# 新起点：荆棘岭 (jingji1) (exit: )
+路径：
+
+# 中断点：荆棘岭 (jingji1)
+# 新起点：荆棘岭 (jingji2) (exit: )
+路径：
+
+# 中断点：荆棘岭 (jingji2)
+# 新起点：荆棘岭 (jingji3) (exit: )
+路径：
+
+# 中断点：荆棘岭 (jingji3)
+# 新起点：荆棘岭 (jingji4) (exit: )
+路径：
+
+# 中断点：荆棘岭 (jingji4)
+# 新起点：荆棘岭 (jingji5) (exit: )
+路径：
+
+# 中断点：荆棘岭 (jingji5)
+# 新起点：荆棘岭 (jingji6) (exit: )
+路径：
+
+# 中断点：荆棘岭 (jingji6)
+# 新起点：荆棘岭 (jingji7) (exit: )
+路径：
+
+# 中断点：荆棘岭 (jingji7)
+# 新起点：荆棘岭 (jingji8) (exit: )
+路径：

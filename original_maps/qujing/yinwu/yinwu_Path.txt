@@ -1,0 +1,10 @@
+起点：山门 (shanmen) (exit: )
+路径：
+
+# 中断点：山门 (shanmen)
+# 新起点：剥皮亭 (bopiting) (exit: north: houyuan, west: zhong, east: tianjing, southeast: rouku)
+路径：north;south;west;west;east;east;east;west;southeast
+
+# 中断点：肉库 (rouku)
+# 新起点：草坡 (caopo1) (exit: east: lukou, southeast: caopo3)
+路径：east;northwest;northup;west;southwest;southdown;northup;northeast;east;southdown;southeast;northeast;east;southeast;southdown;northup;northwest;west;southwest;southwest;southwest;northeast;northeast;southeast;southeast;southeast;northeast;southwest;southwest;west;west;west;east;east;east;northeast;southeast;east;west;southwest;southeast
